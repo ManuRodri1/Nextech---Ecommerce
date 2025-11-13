@@ -1,35 +1,62 @@
-NexTech – “Construye tu futuro digital en grande”
+NexTech – "Build Your Digital Future at Scale"
 
-NexTech es un e-commerce desarrollado como parte de mi pasantía práctica de Ingeniería de Software en la Universidad del Caribe.
-El proyecto consiste en una tienda virtual especializada en la venta de componentes de computadoras de alto rendimiento, con una experiencia de usuario intuitiva, moderna y enfocada en la estética minimalista.
+NexTech is an e-commerce platform developed as part of my Software Engineering internship at the Universidad del Caribe.
+This project is a virtual store specialized in selling high-performance computer components, offering an intuitive, modern, and minimalistic user experience.
 
-🔗 Sitio en producción:
-https://next-tech-jm.vercel.app/
+🔗 Live Demo:
+👉 https://next-tech-jm.vercel.app/
 
-Descripción del Proyecto
-NexTech fue diseñado pensando en los usuarios que buscan hardware de PC de calidad, ofreciendo una interfaz limpia, categorías bien definidas y una navegación fluida.
-El proyecto incluye:
-Catálogo completo de componentes de alto rendimiento
-Categorías funcionales y organizadas
-Productos destacados y fichas técnicas con información detallada
-Página de producto interactiva con imágenes y especificaciones
-Carrito de compras persistente (localStorage)
-Checkout con formulario de datos personales, envío y pago
-Sección ee contacto y soporte técnico
-Historia y presentación de la marca NexTech
-Este e-commerce está optimizado para ser responsive, accesible y fácil de usar para cualquier tipo de comprador.
+📘 Project Overview
 
-Tecnologías utilizadas
-El proyecto fue construido utilizando herramientas modernas del ecosistema JavaScript:
+NexTech was designed for users looking for high-quality PC hardware, providing a clean interface, well-organized categories, and smooth navigation.
+The platform includes:
+
+🧩 Full catalog of high-performance PC components
+
+🗂️ Functional and well-structured product categories
+
+⭐ Featured products with detailed technical sheets
+
+🖼️ Interactive product pages with images and specifications
+
+🛒 Persistent shopping cart using localStorage
+
+🧾 Checkout flow with contact details, shipping, and payment sections
+
+📞 Contact page and technical support for warranty products
+
+🏷️ Brand history and presentation for NexTech
+
+The entire e-commerce experience is responsive, accessible, and optimized for all device sizes. 
+Technologies Used
+
+This project was built using modern tools from the JavaScript ecosystem:
+
 Frontend & Backend
+
 Next.js 14 (App Router)
+
 React
+
 TypeScript
-Estilos: 
+
+Styling
+
 Tailwind CSS
-Diseño minimalista con temática moderna y tonos oscuros
-Despliegue: 
-Vercel (Build automático y CI/CD)
-Estado y almacenamiento
-Carrito implementado con localStorage
-Datos estáticos para productos y categorías (modo prototipo)
+
+Minimalistic design with a modern, dark-themed aesthetic
+
+Deployment
+
+Vercel
+
+Automatic builds
+
+CI/CD integration
+
+State & Storage
+
+Shopping cart implemented with localStorage
+
+Static data for products and categories (prototype mode)
+
