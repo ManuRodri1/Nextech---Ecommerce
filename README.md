@@ -25,10 +25,10 @@ Frontend & Backend
 Next.js 14 (App Router)
 React
 TypeScript
-Estilos
+Estilos: 
 Tailwind CSS
 Diseño minimalista con temática moderna y tonos oscuros
-Despliegue
+Despliegue: 
 Vercel (Build automático y CI/CD)
 Estado y almacenamiento
 Carrito implementado con localStorage
